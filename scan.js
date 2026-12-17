@@ -1,7 +1,7 @@
 const fs = require('fs');
 const rules = [
   {id: 'SEC001', text: 'Hardcoded token', re: /TOKEN-[A-Z0-9]{8}/, level: 'error', sev: '9.0'},
-  {id: 'SEC002', text: 'Hardcoded password', re /password\s*=\s*\S+/i, level: 'warning', sev: '5.0'}
+  {id: 'SEC002', text: 'Hardcoded password', re password\s*=\s*\S+/i, level: 'warning', sev: '5.0'}
 ];
 
 const results = [];
