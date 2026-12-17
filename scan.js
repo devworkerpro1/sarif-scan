@@ -6,7 +6,7 @@ const rules = [
 
 const results = [];
 for (const f of fs.readdirSync('src')) {
-  const lines = readFileSync('src/' + f, 'utf8').split('\n');
+  const lines = fs.readFileSync('src/' + f, 'utf8').split('\n');
   lines.forEach((line, i) => {
     for (const r of rules) {
       if (!r.re.test(line)) continue;
